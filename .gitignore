@@ -1,0 +1,10 @@
+# Raw phone originals never go to git (GPS/EXIF, huge files)
+raw/
+.DS_Store
+*.heic
+*.HEIC
+*.mov
+*.MOV
+
+# Local-only notes
+PRIVATE.md

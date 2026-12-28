@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{meta_desc}}">
+{{seo_links}}
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{meta_desc}}">
+<meta property="og:locale" content="{{og_locale}}">
+<meta name="theme-color" content="#F3EEE6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{root}}site.css">
+<script type="application/ld+json">{{schema}}</script>
+</head>
+<body>
+<a class="skip" href="#main">{{skip}}</a>
+
+<header class="hdr" id="top">
+  <a class="brand" href="{{home}}" aria-label="DH Renovations"><span class="brand-dh">DH</span><span class="brand-rest">Renovations</span></a>
+  <nav class="nav" aria-label="{{nav_label}}">
+    <a href="#services">{{nav_services}}</a>
+    <a href="#projects">{{nav_projects}}</a>
+    <a href="#about">{{nav_about}}</a>
+    <a href="#commercial">{{nav_commercial}}</a>
+    <a href="#contact">{{nav_contact}}</a>
+  </nav>
+  <div class="hdr-right">
+    <div class="lang" role="group" aria-label="{{lang_label}}">
+      <a href="{{en_href}}" data-setlang="en" lang="en" {{en_current}}>EN</a>
+      <a href="{{es_href}}" data-setlang="es" lang="es" {{es_current}}>ES</a>
+    </div>
+    <a class="btn btn-dark hdr-call" href="tel:+17864394194">786-439-4194</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero"{{hero_style}}>
+  <div class="hero-inner">
+    <p class="eyebrow">{{hero_eyebrow}}</p>
+    <h1>{{hero_h1}}</h1>
+    <p class="hero-sub">{{hero_sub}}</p>
+    <div class="cta-row">
+      <a class="btn btn-wa" data-wa href="https://wa.me/17864394194">{{wa_svg}}{{cta_wa}}</a>
+      <a class="btn btn-ghost-light" href="tel:+17864394194">{{cta_call}}</a>
+    </div>
+  </div>
+  <ul class="facts">
+    <li><strong>15</strong><span>{{fact_years}}</span></li>
+    <li><strong>3</strong><span>{{fact_counties}}</span></li>
+    <li><strong>EN · ES</strong><span>{{fact_lang}}</span></li>
+  </ul>
+</section>
+
+<section class="sec" id="services" aria-labelledby="services-h">
+  <p class="eyebrow">{{svc_eyebrow}}</p>
+  <h2 id="services-h">{{svc_h2}}</h2>
+  <div class="svc-grid">
+    <article class="svc"><div class="ph ph-tall" data-photo="kitchen"><span>{{photo_soon}}</span></div><h3>{{svc1_h}}</h3><p>{{svc1_p}}</p></article>
+    <article class="svc"><div class="ph ph-tall" data-photo="bathroom"><span>{{photo_soon}}</span></div><h3>{{svc2_h}}</h3><p>{{svc2_p}}</p></article>
+    <article class="svc"><div class="ph ph-tall" data-photo="flooring"><span>{{photo_soon}}</span></div><h3>{{svc3_h}}</h3><p>{{svc3_p}}</p></article>
+    <article class="svc"><div class="ph ph-tall" data-photo="walls"><span>{{photo_soon}}</span></div><h3>{{svc4_h}}</h3><p>{{svc4_p}}</p></article>
+  </div>
+  <p class="svc-more">{{svc_more}}</p>
+</section>
+
+<section class="sec sec-alt" id="projects" aria-labelledby="projects-h">
+  <p class="eyebrow">{{prj_eyebrow}}</p>
+  <h2 id="projects-h">{{prj_h2}}</h2>
+  <p class="lede">{{prj_sub}}</p>
+  <div class="prj-grid">
+    <div class="ph ph-wide"><span>{{photo_soon}}</span></div>
+    <div class="ph"><span>{{photo_soon}}</span></div>
+    <div class="ph"><span>{{photo_soon}}</span></div>
+    <div class="ph"><span>{{photo_soon}}</span></div>
+    <div class="ph"><span>{{photo_soon}}</span></div>
+    <div class="ph ph-wide"><span>{{photo_soon}}</span></div>
+  </div>
+</section>
+
+<section class="sec about" id="about" aria-labelledby="about-h">
+  <div class="ph ph-portrait"><span>{{about_photo}}</span></div>
+  <div>
+    <p class="eyebrow">{{about_eyebrow}}</p>
+    <h2 id="about-h">{{about_h2}}</h2>
+    <p class="lede">{{about_p}}</p>
+    <p class="todo">{{about_todo}}</p>
+  </div>
+</section>
+
+<section class="band" id="commercial" aria-labelledby="commercial-h">
+  <div>
+    <h2 id="commercial-h">{{com_h2}}</h2>
+    <p>{{com_p}}</p>
+  </div>
+  <a class="btn btn-light" data-wa="commercial" href="https://wa.me/17864394194">{{com_btn}}</a>
+</section>
+
+<section class="sec contact" id="contact" aria-labelledby="contact-h">
+  <div>
+    <p class="eyebrow">{{ct_eyebrow}}</p>
+    <h2 id="contact-h">{{ct_h2}}</h2>
+    <p class="lede">{{ct_sub}}</p>
+    <p class="ct-links"><a href="tel:+17864394194">786-439-4194</a></p>
+  </div>
+  <form class="form" id="quote-form" novalidate>
+    <label for="q-name">{{f_name}}</label>
+    <input id="q-name" name="name" autocomplete="name" required>
+    <label for="q-service">{{f_service}}</label>
+    <select id="q-service" name="service">
+      <option>{{svc1_h}}</option><option>{{svc2_h}}</option><option>{{svc3_h}}</option><option>{{svc4_h}}</option><option>{{f_commercial}}</option><option>{{f_other}}</option>
+    </select>
+    <label for="q-city">{{f_city}}</label>
+    <input id="q-city" name="city" autocomplete="address-level2">
+    <label for="q-msg">{{f_msg}}</label>
+    <textarea id="q-msg" name="msg" rows="4"></textarea>
+    <p class="form-err" id="q-err" aria-live="polite"></p>
+    <button class="btn btn-wa" type="submit">{{wa_svg}}{{f_send}}</button>
+    <p class="form-note">{{f_note}}</p>
+  </form>
+</section>
+
+</main>
+
+<footer class="ftr">
+  <span class="brand"><span class="brand-dh">DH</span><span class="brand-rest">Renovations</span></span>
+  <span>{{ftr_area}}</span>
+  <span>&copy; <span id="yr">2026</span> DH Renovations</span>
+</footer>
+
+<div class="mbar">
+  <a href="tel:+17864394194">{{mbar_call}}</a>
+  <a class="mbar-wa" data-wa href="https://wa.me/17864394194">{{wa_svg}}WhatsApp</a>
+</div>
+<a class="wa-fab" data-wa href="https://wa.me/17864394194" aria-label="{{wa_aria}}">{{wa_svg}}</a>
+
+<script id="i18n" type="application/json">{{js_strings}}</script>
+<script src="{{root}}site.js" defer></script>
+</body>
+</html>
