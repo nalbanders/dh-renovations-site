@@ -2,7 +2,7 @@
 *Update before ending every session. Read after CONTEXT.md.*
 
 ## Last updated
-2026-12-28 — Session 1 (Armen + Claude). Home page first draft built in EN and ES. Repo github.com/nalbanders/dh-renovations-site created (PUBLIC). Claude GitHub App set to all repositories on the nalbanders account so sessions can push. No custom domain yet.
+2026-12-28 — Session 1 (Armen + Claude). Home page first draft built in EN and ES. Repo github.com/nalbanders/dh-renovations-site created (PUBLIC). Claude GitHub App set to all repositories on the nalbanders account so sessions can push. Draft pushed to `main` from the session's cloud clone; GitHub Pages on (main, root). LIVE preview: https://nalbanders.github.io/dh-renovations-site/ (verified in Chrome, real fonts load). No custom domain yet.
 
 ## Done
 - Phase 1 interview and Phase 2 research (decisions in CONTEXT.md).
@@ -20,7 +20,6 @@
 - SITE_URL in build.py is empty, so canonical/hreflang/og:url are not emitted yet. Set it when the domain exists.
 - Nav links are in-page anchors; separate service, project, county and commercial pages not built.
 - Media pipeline not built. The device VM has Pillow and ffmpeg but no HEIC decoder; decide the HEIC route when the first photos arrive.
-- Google Fonts (Instrument Serif, Manrope) could not load in the test sandbox; confirm the real fonts on Armen's machine.
 
 ## Waiting on Armen
 - Photos/videos in raw/<house>/ (one great wide kitchen or bath shot unblocks the hero).
