@@ -14,6 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+{{hero_preload}}
 <link rel="stylesheet" href="{{root}}site.css">
 <script type="application/ld+json">{{schema}}</script>
 </head>
@@ -57,16 +58,40 @@
   </ul>
 </section>
 
-<section class="sec" id="services" aria-labelledby="services-h">
+<section class="intro" id="services" aria-labelledby="services-h">
   <p class="eyebrow">{{svc_eyebrow}}</p>
   <h2 id="services-h">{{svc_h2}}</h2>
-  <div class="svc-grid">
-    <article class="svc"><div class="ph ph-tall" data-photo="kitchen"><span>{{photo_soon}}</span></div><h3>{{svc1_h}}</h3><p>{{svc1_p}}</p></article>
-    <article class="svc"><div class="ph ph-tall" data-photo="bathroom"><span>{{photo_soon}}</span></div><h3>{{svc2_h}}</h3><p>{{svc2_p}}</p></article>
-    <article class="svc"><div class="ph ph-tall" data-photo="flooring"><span>{{photo_soon}}</span></div><h3>{{svc3_h}}</h3><p>{{svc3_p}}</p></article>
-    <article class="svc"><div class="ph ph-tall" data-photo="walls"><span>{{photo_soon}}</span></div><h3>{{svc4_h}}</h3><p>{{svc4_p}}</p></article>
+  <p class="lede">{{svc_intro}}</p>
+</section>
+
+{{chapters}}
+
+<p class="svc-more">{{svc_more}}</p>
+
+<section class="sec" id="transformations" aria-labelledby="ba-h">
+  <p class="eyebrow">{{ba_eyebrow}}</p>
+  <h2 id="ba-h">{{ba_h2}}</h2>
+  <p class="lede">{{ba_sub}}</p>
+  <div class="ba-list">
+    <figure class="ba">
+      <div class="ba-frame" data-ba>
+        <img src="{{root}}assets/ba-bath-after.jpg" alt="{{ba1_alt}}" loading="lazy" decoding="async" width="1200" height="800">
+        <div class="ba-before" aria-hidden="true"><span>{{ba_slot}}</span></div>
+        <span class="ba-tag ba-tag-before" aria-hidden="true">{{ba_before}}</span>
+        <span class="ba-tag ba-tag-after" aria-hidden="true">{{ba_after}}</span>
+      </div>
+      <figcaption>{{ba1_cap}}</figcaption>
+    </figure>
+    <figure class="ba">
+      <div class="ba-frame" data-ba>
+        <img src="{{root}}assets/ba-kitchen-after.jpg" alt="{{ba2_alt}}" loading="lazy" decoding="async" width="1200" height="800">
+        <div class="ba-before" aria-hidden="true"><span>{{ba_slot}}</span></div>
+        <span class="ba-tag ba-tag-before" aria-hidden="true">{{ba_before}}</span>
+        <span class="ba-tag ba-tag-after" aria-hidden="true">{{ba_after}}</span>
+      </div>
+      <figcaption>{{ba2_cap}}</figcaption>
+    </figure>
   </div>
-  <p class="svc-more">{{svc_more}}</p>
 </section>
 
 <section class="sec sec-alt" id="projects" aria-labelledby="projects-h">
@@ -74,12 +99,7 @@
   <h2 id="projects-h">{{prj_h2}}</h2>
   <p class="lede">{{prj_sub}}</p>
   <div class="prj-grid">
-    <div class="ph ph-wide"><span>{{photo_soon}}</span></div>
-    <div class="ph"><span>{{photo_soon}}</span></div>
-    <div class="ph"><span>{{photo_soon}}</span></div>
-    <div class="ph"><span>{{photo_soon}}</span></div>
-    <div class="ph"><span>{{photo_soon}}</span></div>
-    <div class="ph ph-wide"><span>{{photo_soon}}</span></div>
+{{prj_items}}
   </div>
 </section>
 

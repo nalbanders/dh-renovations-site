@@ -14,6 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../assets/hero.jpg">
 <link rel="stylesheet" href="../site.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "DH Renovations", "telephone": "+17864394194", "description": "Cocinas, baños, pisos y remodelación de interiores en Miami-Dade, Broward y Palm Beach. 15 años en Miami. Escríbele a Yans por WhatsApp o llama al 786-439-4194.", "areaServed": ["Miami-Dade County, FL", "Broward County, FL", "Palm Beach County, FL"], "knowsLanguage": ["en", "es"]}</script>
 </head>
@@ -40,7 +41,7 @@
 
 <main id="main">
 
-<section class="hero">
+<section class="hero" style="--hero-img:url('../assets/hero.jpg')">
   <div class="hero-inner">
     <p class="eyebrow">Cocinas · Baños · Pisos · Sur de la Florida</p>
     <h1>Haz realidad la casa que siempre <em>soñaste.</em></h1>
@@ -57,16 +58,75 @@
   </ul>
 </section>
 
-<section class="sec" id="services" aria-labelledby="services-h">
+<section class="intro" id="services" aria-labelledby="services-h">
   <p class="eyebrow">Servicios</p>
   <h2 id="services-h">Lo que mejor hacemos</h2>
-  <div class="svc-grid">
-    <article class="svc"><div class="ph ph-tall" data-photo="kitchen"><span>Foto próximamente</span></div><h3>Cocinas</h3><p>Gabinetes, topes, backsplash e iluminación. El lugar donde todos terminan reunidos, bien hecho.</p></article>
-    <article class="svc"><div class="ph ph-tall" data-photo="bathroom"><span>Foto próximamente</span></div><h3>Baños</h3><p>Duchas, losas, vanities y cristal. De un baño cansado a uno que da gusto usar.</p></article>
-    <article class="svc"><div class="ph ph-tall" data-photo="flooring"><span>Foto próximamente</span></div><h3>Pisos</h3><p>Porcelanato, losa tipo madera y vinil. Nivelado, con líneas limpias, de pared a pared.</p></article>
-    <article class="svc"><div class="ph ph-tall" data-photo="walls"><span>Foto próximamente</span></div><h3>Paredes y framing</h3><p>Abre un espacio o divídelo. Framing, drywall, terminación y pintura.</p></article>
+  <p class="lede">Los espacios que cambian cómo se siente una casa.</p>
+</section>
+
+<section class="chap" aria-labelledby="chap-1">
+  <img class="chap-img" src="../assets/svc-kitchen.jpg" alt="Cocina con gabinetes de madera, topes blancos y equipos de acero" loading="lazy" decoding="async" width="1200" height="800">
+  <div class="chap-body">
+    <p class="chap-num">01 &middot; Servicios</p>
+    <h2 id="chap-1">Cocinas.</h2>
+    <p>Gabinetes, topes, backsplash e iluminación. El lugar donde todos terminan reunidos, bien hecho.</p>
+    <a class="chap-link" data-wa="svc1" href="https://wa.me/17864394194">Pregunta por tu cocina &rarr;</a>
   </div>
-  <p class="svc-more">También plomería, pintura, puertas, closets y más. Si es dentro de tu casa, pregúntanos.</p>
+</section>
+<section class="chap" aria-labelledby="chap-2">
+  <img class="chap-img" src="../assets/svc-bath.jpg" alt="Bañera independiente frente a losa tipo mármol" loading="lazy" decoding="async" width="1200" height="800">
+  <div class="chap-body">
+    <p class="chap-num">02 &middot; Servicios</p>
+    <h2 id="chap-2">Baños.</h2>
+    <p>Duchas, losas, vanities y cristal. De un baño cansado a uno que da gusto usar.</p>
+    <a class="chap-link" data-wa="svc2" href="https://wa.me/17864394194">Pregunta por tu baño &rarr;</a>
+  </div>
+</section>
+<section class="chap" aria-labelledby="chap-3">
+  <img class="chap-img" src="../assets/svc-floor.jpg" alt="Sala abierta con pisos de porcelanato de gran formato" loading="lazy" decoding="async" width="1200" height="800">
+  <div class="chap-body">
+    <p class="chap-num">03 &middot; Servicios</p>
+    <h2 id="chap-3">Pisos.</h2>
+    <p>Porcelanato, losa tipo madera y vinil. Nivelado, con líneas limpias, de pared a pared.</p>
+    <a class="chap-link" data-wa="svc3" href="https://wa.me/17864394194">Pregunta por tus pisos &rarr;</a>
+  </div>
+</section>
+<section class="chap" aria-labelledby="chap-4">
+  <img class="chap-img" src="../assets/svc-walls.jpg" alt="Cuarto con vigas a la vista y un loft integrado" loading="lazy" decoding="async" width="1200" height="800">
+  <div class="chap-body">
+    <p class="chap-num">04 &middot; Servicios</p>
+    <h2 id="chap-4">Paredes y framing.</h2>
+    <p>Abre un espacio o divídelo. Framing, drywall, terminación y pintura.</p>
+    <a class="chap-link" data-wa="svc4" href="https://wa.me/17864394194">Pregunta por tu proyecto &rarr;</a>
+  </div>
+</section>
+
+<p class="svc-more">También plomería, pintura, puertas, closets y más. Si es dentro de tu casa, pregúntanos.</p>
+
+<section class="sec" id="transformations" aria-labelledby="ba-h">
+  <p class="eyebrow">Antes y después</p>
+  <h2 id="ba-h">Mira la transformación</h2>
+  <p class="lede">Sigue bajando. El antes se levanta y deja ver el resultado.</p>
+  <div class="ba-list">
+    <figure class="ba">
+      <div class="ba-frame" data-ba>
+        <img src="../assets/ba-bath-after.jpg" alt="Baño con ducha de cristal, vanity de madera y espejo con luz" loading="lazy" decoding="async" width="1200" height="800">
+        <div class="ba-before" aria-hidden="true"><span>Aquí va la foto del antes o de la obra</span></div>
+        <span class="ba-tag ba-tag-before" aria-hidden="true">Antes</span>
+        <span class="ba-tag ba-tag-after" aria-hidden="true">Después</span>
+      </div>
+      <figcaption>Remodelación de baño</figcaption>
+    </figure>
+    <figure class="ba">
+      <div class="ba-frame" data-ba>
+        <img src="../assets/ba-kitchen-after.jpg" alt="Cocina con isla tipo cascada y banquetas" loading="lazy" decoding="async" width="1200" height="800">
+        <div class="ba-before" aria-hidden="true"><span>Aquí va la foto del antes o de la obra</span></div>
+        <span class="ba-tag ba-tag-before" aria-hidden="true">Antes</span>
+        <span class="ba-tag ba-tag-after" aria-hidden="true">Después</span>
+      </div>
+      <figcaption>Remodelación de cocina</figcaption>
+    </figure>
+  </div>
 </section>
 
 <section class="sec sec-alt" id="projects" aria-labelledby="projects-h">
@@ -74,12 +134,12 @@
   <h2 id="projects-h">Proyectos recientes</h2>
   <p class="lede">Casas reales y fotos reales. Nada de imágenes de catálogo.</p>
   <div class="prj-grid">
-    <div class="ph ph-wide"><span>Foto próximamente</span></div>
-    <div class="ph"><span>Foto próximamente</span></div>
-    <div class="ph"><span>Foto próximamente</span></div>
-    <div class="ph"><span>Foto próximamente</span></div>
-    <div class="ph"><span>Foto próximamente</span></div>
-    <div class="ph ph-wide"><span>Foto próximamente</span></div>
+    <figure class="prj prj-wide"><img src="../assets/prj-1.jpg" alt="Cocina abierta con gabinetes de madera y puertas corredizas hacia la piscina" loading="lazy" decoding="async" width="1200" height="800"></figure>
+    <figure class="prj"><img src="../assets/prj-2.jpg" alt="Baño con vanity flotante, lavamanos tipo vessel y ducha de cristal" loading="lazy" decoding="async" width="1200" height="800"></figure>
+    <figure class="prj"><img src="../assets/prj-3.jpg" alt="Ducha con nicho iluminado y espejo redondo con luz" loading="lazy" decoding="async" width="1200" height="800"></figure>
+    <figure class="prj"><img src="../assets/prj-4.jpg" alt="Pared de vanity en losa tipo madera con espejo redondo" loading="lazy" decoding="async" width="1200" height="800"></figure>
+    <figure class="prj"><img src="../assets/prj-5.jpg" alt="Cocina blanca con isla larga y pisos de madera oscura" loading="lazy" decoding="async" width="1200" height="800"></figure>
+    <figure class="prj prj-wide"><img src="../assets/prj-6.jpg" alt="Sala con pisos de madera oscura y chimenea" loading="lazy" decoding="async" width="1200" height="800"></figure>
   </div>
 </section>
 
@@ -139,7 +199,7 @@
 </div>
 <a class="wa-fab" data-wa href="https://wa.me/17864394194" aria-label="Escríbele a Yans por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 15L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 1 1-4.2 15l-.4-.2-2.9.8.8-2.8-.2-.4a8.1 8.1 0 0 1 6.9-12.4Zm-3.3 4c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.300s1 2.700 1.200 2.900c.1.2 2 3.200 5 4.300 2.400 1 2.900.8 3.400.7.500 0 1.700-.7 1.900-1.300.2-.700.2-1.200.2-1.300-.1-.2-.3-.2-.6-.4l-2-1c-.300-.1-.500-.1-.700.2l-.9 1.100c-.2.2-.3.2-.6.1-.3-.2-1.200-.5-2.300-1.400-.8-.8-1.400-1.700-1.600-2-.200-.3 0-.4.100-.6l.5-.5.3-.5c0-.2 0-.4 0-.5l-1-2.200c-.2-.5-.4-.5-.6-.5Z"/></svg></a>
 
-<script id="i18n" type="application/json">{"lang": "es", "wa_default": "¡Hola Yans! Encontré DH Renovations en internet y quisiera un presupuesto.", "wa_commercial": "¡Hola Yans! Quisiera hablar de un proyecto comercial.", "wa_form_intro": "¡Hola Yans! Soy {name}. Encontré DH Renovations en internet y quisiera un presupuesto.", "l_service": "Proyecto", "l_city": "Zona", "err_name": "Por favor escribe tu nombre."}</script>
+<script id="i18n" type="application/json">{"lang": "es", "wa_default": "¡Hola Yans! Encontré DH Renovations en internet y quisiera un presupuesto.", "wa_commercial": "¡Hola Yans! Quisiera hablar de un proyecto comercial.", "wa_svc1": "¡Hola Yans! Quisiera un presupuesto para una cocina.", "wa_svc2": "¡Hola Yans! Quisiera un presupuesto para un baño.", "wa_svc3": "¡Hola Yans! Quisiera un presupuesto para pisos nuevos.", "wa_svc4": "¡Hola Yans! Tengo un proyecto y quisiera un presupuesto.", "wa_form_intro": "¡Hola Yans! Soy {name}. Encontré DH Renovations en internet y quisiera un presupuesto.", "l_service": "Proyecto", "l_city": "Zona", "err_name": "Por favor escribe tu nombre."}</script>
 <script src="../site.js" defer></script>
 </body>
 </html>

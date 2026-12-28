@@ -12,8 +12,15 @@
 - Home page draft: header + EN/ES toggle (remembers choice), hero, 4 services, projects grid, About, Commercial band, quote form -> WhatsApp, mobile Call/WhatsApp bar, desktop WhatsApp button.
 - Verified by screenshot at 390px and 1440px, both languages: no console errors, no horizontal overflow, WhatsApp links pre-filled per language.
 
+## Session 1, later (2026-12-28)
+- Services became four full-bleed photo chapters (the bby-birthday splash pattern): Kitchens, Bathrooms, Flooring, Framing & walls, each with its own pre-filled WhatsApp link.
+- New "See the transformation" section: scroll-driven before/after. The before layer lifts away as the frame scrolls up the screen (no hover or tap, so it works on phones). Reduced-motion users get a static half/half view.
+- Real photos in: hero, 4 chapters, 2 "after" frames, 6 project tiles. All are PLACEHOLDER picks from Armen's Airbnb listing photos (see assets/SOURCES.md). Armen to confirm each room is Yans's work.
+- The two "before" layers are marked slots waiting for before/construction photos.
+
 ## Known gaps in the draft
-- Every photo is a marked slot ("Photo coming"). Hero is a dark block until assets/hero.jpg exists.
+- Source photos are 1200px wide (Airbnb downloads), soft on large desktop screens. Phone originals or the photographer's full-size files would fix that.
+- Before/construction photos missing; About photo still a slot.
 - About copy is one true sentence plus a visible DRAFT NOTE; Yans's story not gathered.
 - Testimonials section not built (waiting on Armen's own words).
 - Quote form goes to WhatsApp only. Email delivery (Formspree or similar) not wired; needs an account tied to the lead email (address in PRIVATE.md).

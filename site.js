@@ -4,7 +4,7 @@
 
   // Pre-filled WhatsApp links in the page's language
   document.querySelectorAll('a[data-wa]').forEach(function (a) {
-    var msg = a.getAttribute('data-wa') === 'commercial' ? S.wa_commercial : S.wa_default;
+    var msg = S['wa_' + a.getAttribute('data-wa')] || S.wa_default;
     a.href = WA + encodeURIComponent(msg);
     a.target = '_blank';
     a.rel = 'noopener noreferrer';
@@ -40,6 +40,28 @@
       if (msg) lines.push(msg);
       window.open(WA + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
     });
+  }
+
+  // Before/after: the "before" layer lifts away as the frame scrolls up the screen. No tap needed.
+  var frames = [].slice.call(document.querySelectorAll('[data-ba]'));
+  if (frames.length) {
+    var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var ticking = false;
+    var update = function () {
+      ticking = false;
+      var vh = window.innerHeight;
+      frames.forEach(function (f) {
+        var r = f.getBoundingClientRect();
+        var p = (vh * 0.82 - (r.top + r.height / 2)) / (vh * 0.42);
+        p = still ? 0.5 : Math.max(0, Math.min(1, p));
+        f.style.setProperty('--p', p.toFixed(3));
+      });
+    };
+    update();
+    if (!still) {
+      window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+      window.addEventListener('resize', update);
+    }
   }
 
   var yr = document.getElementById('yr');
