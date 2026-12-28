@@ -8,7 +8,7 @@ DH Renovations — Yans's renovation business, 15 years in Miami. Personal proje
 
 - Phone / WhatsApp: 786-439-4194 (wa.me/17864394194)
 - Lead email (form delivery only, NEVER shown on the site): kept in PRIVATE.md, which is local-only and git-ignored. This repo is PUBLIC.
-- Domain: none yet (candidates: dhrenovationsmiami.com, dhrenovationsfl.com, dhrenovations.co)
+- Domain: dhrenovation-mia.com (registered at Cloudflare 2026-12-28; DNS in Cloudflare, records set to DNS only). `CNAME` file in the repo; `SITE_URL` in build.py.
 - Online presence today: word of mouth, very light IG/FB. This site is his first professional presence.
 
 ## Site's job

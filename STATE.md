@@ -18,13 +18,14 @@
 - Real photos in: hero, 4 chapters, 2 "after" frames, 6 project tiles. All are PLACEHOLDER picks from Armen's Airbnb listing photos (see assets/SOURCES.md). Armen to confirm each room is Yans's work.
 - The two "before" layers are marked slots waiting for before/construction photos.
 
+- Domain dhrenovation-mia.com bought (Cloudflare). CNAME file, SITE_URL, canonical + hreflang, sitemap.xml and robots.txt added.
+
 ## Known gaps in the draft
 - Source photos are 1200px wide (Airbnb downloads), soft on large desktop screens. Phone originals or the photographer's full-size files would fix that.
 - Before/construction photos missing; About photo still a slot.
 - About copy is one true sentence plus a visible DRAFT NOTE; Yans's story not gathered.
 - Testimonials section not built (waiting on Armen's own words).
 - Quote form goes to WhatsApp only. Email delivery (Formspree or similar) not wired; needs an account tied to the lead email (address in PRIVATE.md).
-- SITE_URL in build.py is empty, so canonical/hreflang/og:url are not emitted yet. Set it when the domain exists.
 - Nav links are in-page anchors; separate service, project, county and commercial pages not built.
 - Media pipeline not built. The device VM has Pillow and ffmpeg but no HEIC decoder; decide the HEIC route when the first photos arrive.
 
@@ -32,7 +33,6 @@
 - Photos/videos in raw/<house>/ (one great wide kitchen or bath shot unblocks the hero).
 - Yans: family photo, story, and the open item in PRIVATE.md.
 - A few rough sentences per project for the three testimonials.
-- Domain purchase + DNS.
 
 ## Next
 1. Media pipeline, then real hero + service photos.

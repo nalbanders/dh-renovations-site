@@ -6,7 +6,7 @@ All copy lives in T below: change BOTH languages in the same edit."""
 import html, json, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SITE_URL = ""  # e.g. "https://dhrenovationsmiami.com" once the domain exists; enables canonical + hreflang
+SITE_URL = "https://dhrenovation-mia.com"  # e.g. "https://dhrenovationsmiami.com" once the domain exists; enables canonical + hreflang
 PHONE = "+17864394194"
 
 WA_SVG = ('<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 15L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 1 1-4.2 15l-.4-.2-2.9.8.8-2.8-.2-.4a8.1 8.1 0 0 1 6.9-12.4Zm-3.3 4c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.300s1 2.700 1.200 2.900c.1.2 2 3.200 5 4.300 2.400 1 2.900.8 3.400.7.500 0 1.700-.7 1.900-1.300.2-.700.2-1.200.2-1.300-.1-.2-.3-.2-.6-.4l-2-1c-.300-.1-.500-.1-.700.2l-.9 1.100c-.2.2-.3.2-.6.1-.3-.2-1.200-.5-2.300-1.400-.8-.8-1.400-1.700-1.600-2-.200-.3 0-.4.100-.6l.5-.5.3-.5c0-.2 0-.4 0-.5l-1-2.200c-.2-.5-.4-.5-.6-.5Z"/></svg>')
@@ -152,3 +152,11 @@ for lang, out in (("en", "index.html"), ("es", os.path.join("es", "index.html"))
     os.makedirs(os.path.dirname(path), exist_ok=True)
     open(path, "w", encoding="utf-8").write(render(lang))
     print("wrote", out)
+if SITE_URL:
+    urls = [SITE_URL + "/", SITE_URL + "/es/"]
+    alt = "".join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{u}"/>' for h, u in (("en", urls[0]), ("es", urls[1]), ("x-default", urls[0])))
+    open(os.path.join(HERE, "sitemap.xml"), "w", encoding="utf-8").write(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+        + "".join(f"  <url><loc>{u}</loc>{alt}</url>\n" for u in urls) + "</urlset>\n")
+    open(os.path.join(HERE, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
+    print("wrote sitemap.xml, robots.txt")
